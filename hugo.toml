@@ -1,5 +1,5 @@
 title = "🌷lizzie mickiewicz"
-baseURL = "https://lizziemickiewicz.github.io/"
+baseURL = "https://lizziemickiewicz.github.io/" 
 theme = "researcher"
 enableEmoji = true
 
@@ -8,26 +8,31 @@ googleAnalytics = ""  # add your tracking id
 
 [params]
   author = "Lizzie Mickiewicz"
-  description = "Research Technician. Neurosurgery. Baylor College of Medicine."
+  description = "Grad Student. Cognitive Psychology. Penn State."
   favicon = "/favicon.ico" 
   logo = ""  # url or path to a logo to put in the header
   [params.footer]
     text = "made with 🌷 © lizzie mickiewicz"
-    url = "https://github.com/lizziemickiewicz/lizziemickiewicz.github.io/"
+    url = "https://github.com/lizziemickiewicz/lizziemickiewicz.github.io/" 
   [params.style]
     fontFamily = "sans-serif"
     pageWidth = "850px"
     avatarSize = "185px"
-    colorBlack = "#222222"
+    colorBlack = "#000000"
     colorRed = "#FB4689"
   [[params.socialIcons]]
     icon = "fas fa-envelope"
     title = "Email"
-    url = "mailto:elizabeth.mickiewicz@bcm.edu"
+    url = "mailto:ebm5913@psu.edu"
   [[params.socialIcons]]
     icon = "fab fa-github"
     title = "GitHub"
     url = "https://github.com/lizziemickiewicz"
+  [[params.socialIcons]]
+    icon = "fas fa-graduation-cap"
+    title = "Google Scholar"
+    url = "https://scholar.google.com/citations?user=6m7Q8WcAAAAJ&hl=en&oi=ao"
+
 
 [permalinks]
   "/" = "/:filename"
@@ -47,7 +52,7 @@ googleAnalytics = ""  # add your tracking id
     weight = 3
   [[menu.main]]
     name = "cv"
-    url = "/mickiewicz-cv.pdf"
+    url = "/web-cv.pdf"
     weight = 4
 
 [markup.goldmark.renderer]
