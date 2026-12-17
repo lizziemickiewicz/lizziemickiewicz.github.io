@@ -8,7 +8,7 @@ googleAnalytics = ""  # add your tracking id
 
 [params]
   author = "Lizzie Mickiewicz"
-  description = "Grad Student. Cognitive Psychology. Penn State."
+  description = "Lizzie Mickiewicz. Grad student in cognitive psychology at Penn State."
   favicon = "/favicon.ico" 
   logo = ""  # url or path to a logo to put in the header
   [params.footer]
